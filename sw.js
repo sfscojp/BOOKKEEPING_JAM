@@ -1,5 +1,5 @@
-const CACHE="bookkeeping-jam-v1.0.0";
-const FILES=["./","./index.html","./manifest.json","./icon-192.png","./icon-512.png"];
+const CACHE="bookkeeping-jam-v2.0.0";
+const FILES=["./","./index.html","./manifest.json","./icon-192.png","./icon-512.png","./characters.png"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("bookkeeping-jam-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",event=>{

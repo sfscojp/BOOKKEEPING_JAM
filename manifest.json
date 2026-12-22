@@ -1,16 +1,26 @@
 {
-  "name":"BOOKKEEPING JAM - 日商簿記2級",
-  "short_name":"BOOKKEEPING JAM",
-  "description":"会社と工場の経営を通じて商業簿記・工業簿記を学ぶ",
-  "id":"./",
-  "start_url":"./index.html",
-  "scope":"./",
-  "display":"standalone",
-  "background_color":"#101721",
-  "theme_color":"#101721",
-  "lang":"ja",
-  "icons":[
-    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  "name": "BOOKKEEPING JAM · NOCTURNE",
+  "short_name": "BOOKKEEPING JAM",
+  "description": "会社と工場の経営を通じて商業簿記・工業簿記を学ぶ",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#130f1d",
+  "theme_color": "#130f1d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

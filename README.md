@@ -1,4 +1,4 @@
-# BOOKKEEPING JAM Ver.1.0
+# BOOKKEEPING JAM Ver.2.0 NOCTURNE
 オリジナルの経営シミュレーション＋簿記パズル学習ゲーム（日本語）。
 商業簿記15ミッション・工業簿記16ミッション。外部ライブラリ、API、ログイン不要。
 
@@ -8,7 +8,7 @@ index.html をブラウザで開きます。基本ゲームは単独HTMLでも�
 
 ## GitHub Pagesで公開する
 1. GitHubで新規リポジトリを作成。
-2. ZIPの中身（index.html、manifest.json、sw.js、アイコン2点、README.md）をリポジトリ直下にアップロード。
+2. ZIPの中身（index.html、manifest.json、sw.js、アイコン2点、characters.png、README.md）をリポジトリ直下にアップロード。
 3. Settings → Pages → Deploy from a branch → main / (root) → Save。
 4. 公開されたHTTPS URLを開く。
 
@@ -16,6 +16,9 @@ iPhone：Safariでページを開く → 共有 → ホーム画面に追加。
 Android：Chromeでページを開く → メニュー → ホーム画面に追加／インストール。
 初回ロード後、Service Workerによってオフライン動作が可能。端末・ブラウザによって挙動は異なる。
 進捗は各科目別に同じブラウザの localStorage へ保存します。クラウド同期なし。
+
+## 新しいビジュアル
+成人のオリジナルキャラクター（商業簿記：CFO 瀬名玲奈、工業簿記：COO 黒瀬美緒）、夜景をテーマとしたモード別UI、プロフィール、ミッションに連動する会話を追加。衣装はゲーム用のファッション表現です。
 
 ## 学習の仕組み
 仕入・販売・借入・設備購入や製造量の選択で金額が変化します。
