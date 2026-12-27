@@ -1,26 +1,15 @@
 {
-  "name": "BOOKKEEPING JAM · NOCTURNE",
-  "short_name": "BOOKKEEPING JAM",
-  "description": "会社と工場の経営を通じて商業簿記・工業簿記を学ぶ",
-  "id": "./",
+  "name": "BOOKKEEPING JAM — CITY EMPIRE",
+  "short_name": "CITY EMPIRE",
+  "description": "日商簿記2級の商業・工業簿記と経営シミュレーション",
+  "lang": "ja",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#130f1d",
-  "theme_color": "#130f1d",
-  "lang": "ja",
+  "background_color": "#0c1019",
+  "theme_color": "#111725",
   "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
